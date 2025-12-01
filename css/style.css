@@ -22,16 +22,19 @@
 * {
 	margin: 0;
 	padding: 0;
+	box-sizing: border-box;
 }
 
 /* Estilo Desktop */ 
 body{
 	background-color: #0E1014;
 	color: #FFFFFF;
+	overflow-x: hidden;
 }
 
 header img{
 	display: block;
+	margin: 75px auto 0 auto;
 	margin: 75px 0 0 360px;
 }
 
@@ -40,6 +43,7 @@ h1{
 	font-size: 64px;
 	text-align: center;
 	margin-top: 60px;
+	padding: 0 16px;
 }
 
 h1 span{
@@ -51,7 +55,7 @@ p{
 	font-size: 24px;
 	text-align: center;
 	margin: 24px auto 0;
-	width: 792px;
+	max-width: 792px;
 }
 
 a{
@@ -75,7 +79,7 @@ a:hover{
 
 section img{
 	display: block;
-	width: 792px;
+	max-width: 100%;
 	height: 446px;
 	margin: 0 auto;
 }
